@@ -1,0 +1,26 @@
+# Autotools generated build output
+Makefile
+Makefile.in~
+config.log
+config.status
+config.cache
+aclocal.m4
+autom4te.cache/
+
+# Compiled objects and executables
+*.o
+*.a
+*.so
+*.dll
+*.exe
+fr
+
+# Profiling output
+*.gcda
+*.gcno
+gmon.out
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+*~
